@@ -1,0 +1,1994 @@
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":0,"braquial":0.072527,"tibial":0.061245}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":5,"braquial":0.145861,"tibial":0.125714}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":10,"braquial":0.219194,"tibial":0.189377}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":15,"braquial":0.291722,"tibial":0.251429}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":20,"braquial":0.363443,"tibial":0.314286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":26,"braquial":0.435971,"tibial":0.378755}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":30,"braquial":0.508498,"tibial":0.443223}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":35,"braquial":0.580220,"tibial":0.505275}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":40,"braquial":0.652747,"tibial":0.568132}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":46,"braquial":0.726081,"tibial":0.629377}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":50,"braquial":0.799414,"tibial":0.693040}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":55,"braquial":0.873553,"tibial":0.755092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":60,"braquial":0.946081,"tibial":0.816337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":66,"braquial":1.019414,"tibial":0.880806}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":70,"braquial":1.091136,"tibial":0.945275}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":75,"braquial":1.163663,"tibial":1.006520}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":80,"braquial":1.236190,"tibial":1.069377}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":85,"braquial":1.310330,"tibial":1.134652}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":90,"braquial":1.383663,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":95,"braquial":1.456996,"tibial":1.260366}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":100,"braquial":1.455385,"tibial":1.261172}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":105,"braquial":1.456190,"tibial":1.261172}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":110,"braquial":1.455385,"tibial":1.261172}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":115,"braquial":1.455385,"tibial":1.261172}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":120,"braquial":1.455385,"tibial":1.261172}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":125,"braquial":1.456190,"tibial":1.260366}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":130,"braquial":1.456190,"tibial":1.259560}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":135,"braquial":1.456996,"tibial":1.259560}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":140,"braquial":1.456996,"tibial":1.260366}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":145,"braquial":1.456190,"tibial":1.263590}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":150,"braquial":1.455385,"tibial":1.263590}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":155,"braquial":1.453773,"tibial":1.263590}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":160,"braquial":1.452967,"tibial":1.264396}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":165,"braquial":1.453773,"tibial":1.263590}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":170,"braquial":1.454579,"tibial":1.263590}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":175,"braquial":1.453773,"tibial":1.263590}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":180,"braquial":1.453773,"tibial":1.263590}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":185,"braquial":1.452161,"tibial":1.262784}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":190,"braquial":1.451355,"tibial":1.261978}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":195,"braquial":1.451355,"tibial":1.261978}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":200,"braquial":1.450549,"tibial":1.261172}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":205,"braquial":1.449744,"tibial":1.261172}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":210,"braquial":1.449744,"tibial":1.261172}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":216,"braquial":1.449744,"tibial":1.257949}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":220,"braquial":1.449744,"tibial":1.257949}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":225,"braquial":1.450549,"tibial":1.257143}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":230,"braquial":1.450549,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":235,"braquial":1.450549,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":240,"braquial":1.451355,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":245,"braquial":1.452967,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":251,"braquial":1.453773,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":255,"braquial":1.453773,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":260,"braquial":1.453773,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":265,"braquial":1.452967,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":270,"braquial":1.450549,"tibial":1.253114}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":275,"braquial":1.451355,"tibial":1.253114}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":280,"braquial":1.450549,"tibial":1.252308}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":285,"braquial":1.449744,"tibial":1.245861}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":291,"braquial":1.449744,"tibial":1.242637}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":295,"braquial":1.450549,"tibial":1.242637}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":300,"braquial":1.451355,"tibial":1.242637}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":305,"braquial":1.451355,"tibial":1.243443}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":310,"braquial":1.451355,"tibial":1.243443}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":315,"braquial":1.450549,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":320,"braquial":1.450549,"tibial":1.247473}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":326,"braquial":1.449744,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":330,"braquial":1.449744,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":335,"braquial":1.449744,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":340,"braquial":1.448938,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":345,"braquial":1.448132,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":350,"braquial":1.445714,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":355,"braquial":1.446520,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":360,"braquial":1.446520,"tibial":1.245861}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":365,"braquial":1.447326,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":370,"braquial":1.449744,"tibial":1.249084}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":375,"braquial":1.449744,"tibial":1.249084}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":380,"braquial":1.450549,"tibial":1.249084}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":385,"braquial":1.454579,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":390,"braquial":1.453773,"tibial":1.258755}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":395,"braquial":1.452967,"tibial":1.258755}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":400,"braquial":1.452967,"tibial":1.258755}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":405,"braquial":1.453773,"tibial":1.257949}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":410,"braquial":1.453773,"tibial":1.257949}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":415,"braquial":1.453773,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":420,"braquial":1.453773,"tibial":1.257143}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":425,"braquial":1.454579,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":430,"braquial":1.454579,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":435,"braquial":1.454579,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":441,"braquial":1.452967,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":445,"braquial":1.452967,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":450,"braquial":1.454579,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":455,"braquial":1.454579,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":461,"braquial":1.455385,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":465,"braquial":1.453773,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":470,"braquial":1.453773,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":475,"braquial":1.453773,"tibial":1.254725}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":480,"braquial":1.451355,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":485,"braquial":1.448938,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":490,"braquial":1.448938,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":495,"braquial":1.448938,"tibial":1.256337}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":501,"braquial":1.448132,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":505,"braquial":1.447326,"tibial":1.255531}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":510,"braquial":1.447326,"tibial":1.254725}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":515,"braquial":1.448132,"tibial":1.254725}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":520,"braquial":1.448938,"tibial":1.253919}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":525,"braquial":1.448938,"tibial":1.253114}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":530,"braquial":1.445714,"tibial":1.249890}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":535,"braquial":1.445714,"tibial":1.249890}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":541,"braquial":1.446520,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":545,"braquial":1.446520,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":550,"braquial":1.446520,"tibial":1.247473}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":555,"braquial":1.446520,"tibial":1.247473}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":560,"braquial":1.445714,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":565,"braquial":1.447326,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":570,"braquial":1.445714,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":575,"braquial":1.444908,"tibial":1.247473}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":580,"braquial":1.447326,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":585,"braquial":1.447326,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":590,"braquial":1.448938,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":595,"braquial":1.449744,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":601,"braquial":1.448938,"tibial":1.249084}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":605,"braquial":1.448938,"tibial":1.249084}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":611,"braquial":1.447326,"tibial":1.249084}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":615,"braquial":1.446520,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":621,"braquial":1.447326,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":625,"braquial":1.445714,"tibial":1.249890}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":630,"braquial":1.448938,"tibial":1.253114}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":635,"braquial":1.450549,"tibial":1.253114}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":640,"braquial":1.450549,"tibial":1.253919}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":645,"braquial":1.451355,"tibial":1.253919}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":650,"braquial":1.451355,"tibial":1.253919}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":655,"braquial":1.450549,"tibial":1.253919}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":661,"braquial":1.451355,"tibial":1.253919}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":665,"braquial":1.450549,"tibial":1.253919}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":670,"braquial":1.450549,"tibial":1.253919}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":675,"braquial":1.451355,"tibial":1.253114}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":680,"braquial":1.450549,"tibial":1.251502}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":685,"braquial":1.450549,"tibial":1.251502}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":690,"braquial":1.449744,"tibial":1.250696}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":695,"braquial":1.448938,"tibial":1.250696}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":700,"braquial":1.448132,"tibial":1.249084}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":705,"braquial":1.448938,"tibial":1.249084}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":711,"braquial":1.449744,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":715,"braquial":1.450549,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":721,"braquial":1.449744,"tibial":1.248278}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":725,"braquial":1.449744,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":730,"braquial":1.449744,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":735,"braquial":1.448132,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":740,"braquial":1.448938,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":745,"braquial":1.446520,"tibial":1.246667}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":750,"braquial":1.446520,"tibial":1.245055}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":755,"braquial":1.447326,"tibial":1.245861}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":760,"braquial":1.446520,"tibial":1.245861}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":765,"braquial":1.446520,"tibial":1.245055}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":770,"braquial":1.446520,"tibial":1.242637}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":775,"braquial":1.448132,"tibial":1.242637}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":780,"braquial":1.448938,"tibial":1.243443}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":785,"braquial":1.449744,"tibial":1.243443}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":790,"braquial":1.449744,"tibial":1.243443}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":795,"braquial":1.449744,"tibial":1.243443}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":801,"braquial":1.451355,"tibial":1.243443}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":806,"braquial":1.452161,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":810,"braquial":1.452161,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":815,"braquial":1.452161,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":820,"braquial":1.451355,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":825,"braquial":1.451355,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":831,"braquial":1.451355,"tibial":1.237802}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":835,"braquial":1.452967,"tibial":1.237802}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":841,"braquial":1.452967,"tibial":1.238608}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":845,"braquial":1.453773,"tibial":1.238608}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":850,"braquial":1.453773,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":855,"braquial":1.452967,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":860,"braquial":1.452161,"tibial":1.238608}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":865,"braquial":1.452967,"tibial":1.238608}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":870,"braquial":1.454579,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":875,"braquial":1.452161,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":880,"braquial":1.452161,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":885,"braquial":1.451355,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":890,"braquial":1.451355,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":896,"braquial":1.454579,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":900,"braquial":1.451355,"tibial":1.237802}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":905,"braquial":1.451355,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":910,"braquial":1.452161,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":915,"braquial":1.452161,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":920,"braquial":1.451355,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":925,"braquial":1.452161,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":930,"braquial":1.451355,"tibial":1.241832}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":935,"braquial":1.449744,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":940,"braquial":1.449744,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":945,"braquial":1.450549,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":950,"braquial":1.450549,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":955,"braquial":1.449744,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":961,"braquial":1.449744,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":965,"braquial":1.448938,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":970,"braquial":1.448132,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":975,"braquial":1.449744,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":980,"braquial":1.448938,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":985,"braquial":1.448938,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":990,"braquial":1.449744,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":995,"braquial":1.445714,"tibial":1.240220}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1000,"braquial":1.449744,"tibial":1.241832}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1005,"braquial":1.448132,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1010,"braquial":1.447326,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1015,"braquial":1.446520,"tibial":1.241026}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1021,"braquial":1.447326,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1025,"braquial":1.448132,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1030,"braquial":1.448938,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1035,"braquial":1.448938,"tibial":1.239414}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1041,"braquial":1.448132,"tibial":1.237802}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1045,"braquial":1.448938,"tibial":1.236996}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1050,"braquial":1.448938,"tibial":1.236996}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1055,"braquial":1.448938,"tibial":1.236996}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1061,"braquial":1.449744,"tibial":1.236996}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1065,"braquial":1.450549,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1070,"braquial":1.450549,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1075,"braquial":1.448938,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1080,"braquial":1.448132,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1085,"braquial":1.448938,"tibial":1.235385}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1091,"braquial":1.448938,"tibial":1.233773}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1095,"braquial":1.443297,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1100,"braquial":1.442491,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1105,"braquial":1.442491,"tibial":1.230549}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1110,"braquial":1.442491,"tibial":1.230549}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1115,"braquial":1.444103,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1120,"braquial":1.444103,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1125,"braquial":1.444908,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1130,"braquial":1.444908,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1135,"braquial":1.444908,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1141,"braquial":1.447326,"tibial":1.232967}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1145,"braquial":1.446520,"tibial":1.232967}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1150,"braquial":1.447326,"tibial":1.232967}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1155,"braquial":1.447326,"tibial":1.232967}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1160,"braquial":1.447326,"tibial":1.234579}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1165,"braquial":1.446520,"tibial":1.234579}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1171,"braquial":1.447326,"tibial":1.235385}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1175,"braquial":1.446520,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1180,"braquial":1.448132,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1185,"braquial":1.447326,"tibial":1.235385}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1190,"braquial":1.447326,"tibial":1.237802}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1195,"braquial":1.452967,"tibial":1.238608}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1200,"braquial":1.452967,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1205,"braquial":1.453773,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1210,"braquial":1.453773,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1215,"braquial":1.452161,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1220,"braquial":1.452161,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1225,"braquial":1.450549,"tibial":1.236190}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1230,"braquial":1.450549,"tibial":1.233773}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1235,"braquial":1.445714,"tibial":1.233773}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1240,"braquial":1.443297,"tibial":1.233773}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1245,"braquial":1.444103,"tibial":1.233773}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1250,"braquial":1.443297,"tibial":1.232967}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1255,"braquial":1.440879,"tibial":1.233773}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1260,"braquial":1.440879,"tibial":1.232161}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1265,"braquial":1.440879,"tibial":1.232161}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1270,"braquial":1.440879,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1275,"braquial":1.442491,"tibial":1.230549}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1280,"braquial":1.442491,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1285,"braquial":1.442491,"tibial":1.231355}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1290,"braquial":1.442491,"tibial":1.230549}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1295,"braquial":1.442491,"tibial":1.230549}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1300,"braquial":1.440073,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1305,"braquial":1.440879,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1310,"braquial":1.440073,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1315,"braquial":1.440879,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1320,"braquial":1.440879,"tibial":1.228132}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1325,"braquial":1.440879,"tibial":1.228132}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1330,"braquial":1.440073,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1335,"braquial":1.445714,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1340,"braquial":1.444908,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1345,"braquial":1.445714,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1350,"braquial":1.445714,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1355,"braquial":1.448132,"tibial":1.230549}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1360,"braquial":1.446520,"tibial":1.230549}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1365,"braquial":1.447326,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1370,"braquial":1.448132,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1375,"braquial":1.447326,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1380,"braquial":1.447326,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1385,"braquial":1.445714,"tibial":1.227326}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1390,"braquial":1.444908,"tibial":1.226520}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1395,"braquial":1.444908,"tibial":1.226520}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1401,"braquial":1.447326,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1405,"braquial":1.446520,"tibial":1.229744}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1410,"braquial":1.446520,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1416,"braquial":1.446520,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1420,"braquial":1.446520,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1425,"braquial":1.447326,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1430,"braquial":1.447326,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1435,"braquial":1.448132,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1440,"braquial":1.448938,"tibial":1.228938}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1445,"braquial":1.447326,"tibial":1.227326}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1450,"braquial":1.447326,"tibial":1.227326}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1455,"braquial":1.447326,"tibial":1.226520}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1460,"braquial":1.448938,"tibial":1.225714}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1466,"braquial":1.448132,"tibial":1.224103}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1470,"braquial":1.445714,"tibial":1.223297}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1475,"braquial":1.445714,"tibial":1.223297}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1481,"braquial":1.444908,"tibial":1.221685}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1485,"braquial":1.446520,"tibial":1.222491}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1491,"braquial":1.444908,"tibial":1.222491}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1495,"braquial":1.445714,"tibial":1.222491}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1500,"braquial":1.444908,"tibial":1.222491}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1505,"braquial":1.444908,"tibial":1.220879}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1510,"braquial":1.444908,"tibial":1.220879}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1515,"braquial":1.444908,"tibial":1.220879}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1520,"braquial":1.444103,"tibial":1.220879}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1525,"braquial":1.443297,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1530,"braquial":1.442491,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1536,"braquial":1.442491,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1540,"braquial":1.441685,"tibial":1.218462}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1545,"braquial":1.440073,"tibial":1.218462}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1550,"braquial":1.440073,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1555,"braquial":1.439267,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1561,"braquial":1.439267,"tibial":1.212821}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1565,"braquial":1.438462,"tibial":1.212821}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1570,"braquial":1.438462,"tibial":1.212821}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1575,"braquial":1.438462,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1580,"braquial":1.438462,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1585,"braquial":1.437656,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1590,"braquial":1.436850,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1595,"braquial":1.436850,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1600,"braquial":1.435238,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1605,"braquial":1.435238,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1610,"braquial":1.435238,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1615,"braquial":1.435238,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1620,"braquial":1.434432,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1625,"braquial":1.434432,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1630,"braquial":1.434432,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1635,"braquial":1.432821,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1640,"braquial":1.432015,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1646,"braquial":1.433626,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1650,"braquial":1.432821,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1655,"braquial":1.432821,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1661,"braquial":1.432821,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1665,"braquial":1.433626,"tibial":1.220879}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1671,"braquial":1.432015,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1675,"braquial":1.431209,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1680,"braquial":1.430403,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1685,"braquial":1.430403,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1690,"braquial":1.432015,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1695,"braquial":1.432821,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1700,"braquial":1.432821,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1705,"braquial":1.432821,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1710,"braquial":1.432015,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1715,"braquial":1.430403,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1721,"braquial":1.428791,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1725,"braquial":1.428791,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1730,"braquial":1.428791,"tibial":1.211209}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1735,"braquial":1.427179,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1740,"braquial":1.426374,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1745,"braquial":1.424762,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1750,"braquial":1.425568,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1755,"braquial":1.425568,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1760,"braquial":1.423150,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1765,"braquial":1.422344,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1770,"braquial":1.422344,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1775,"braquial":1.423150,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1780,"braquial":1.424762,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1785,"braquial":1.425568,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1790,"braquial":1.426374,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1795,"braquial":1.425568,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1800,"braquial":1.426374,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1805,"braquial":1.424762,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1810,"braquial":1.424762,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1815,"braquial":1.425568,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1821,"braquial":1.427179,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1825,"braquial":1.427179,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1830,"braquial":1.427179,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1835,"braquial":1.428791,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1840,"braquial":1.429597,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1845,"braquial":1.432821,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1850,"braquial":1.432821,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1855,"braquial":1.434432,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1860,"braquial":1.435238,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1865,"braquial":1.435238,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1870,"braquial":1.436850,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1875,"braquial":1.436850,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1880,"braquial":1.436044,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1885,"braquial":1.435238,"tibial":1.211209}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1890,"braquial":1.434432,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1895,"braquial":1.434432,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1900,"braquial":1.432821,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1906,"braquial":1.433626,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1910,"braquial":1.434432,"tibial":1.218462}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1915,"braquial":1.435238,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1920,"braquial":1.436044,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1926,"braquial":1.435238,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1930,"braquial":1.436044,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1935,"braquial":1.436850,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1941,"braquial":1.440073,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1945,"braquial":1.438462,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1951,"braquial":1.436850,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1955,"braquial":1.437656,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1960,"braquial":1.437656,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1965,"braquial":1.439267,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1970,"braquial":1.440073,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1975,"braquial":1.440073,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1980,"braquial":1.440073,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1985,"braquial":1.440879,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1990,"braquial":1.440073,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":1995,"braquial":1.442491,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2000,"braquial":1.440879,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2005,"braquial":1.441685,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2010,"braquial":1.440879,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2015,"braquial":1.440879,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2020,"braquial":1.440879,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2025,"braquial":1.440073,"tibial":1.212821}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2030,"braquial":1.439267,"tibial":1.212821}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2035,"braquial":1.438462,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2040,"braquial":1.437656,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2045,"braquial":1.437656,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2050,"braquial":1.437656,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2055,"braquial":1.436850,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2060,"braquial":1.436850,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2065,"braquial":1.438462,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2070,"braquial":1.437656,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2075,"braquial":1.437656,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2080,"braquial":1.437656,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2085,"braquial":1.437656,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2090,"braquial":1.439267,"tibial":1.211209}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2095,"braquial":1.437656,"tibial":1.211209}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2100,"braquial":1.442491,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2105,"braquial":1.441685,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2111,"braquial":1.440879,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2115,"braquial":1.441685,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2120,"braquial":1.440879,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2125,"braquial":1.439267,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2130,"braquial":1.439267,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2135,"braquial":1.439267,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2141,"braquial":1.438462,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2145,"braquial":1.437656,"tibial":1.223297}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2150,"braquial":1.438462,"tibial":1.223297}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2155,"braquial":1.438462,"tibial":1.223297}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2161,"braquial":1.438462,"tibial":1.224103}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2165,"braquial":1.437656,"tibial":1.224908}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2170,"braquial":1.438462,"tibial":1.224103}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2175,"braquial":1.439267,"tibial":1.224103}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2180,"braquial":1.439267,"tibial":1.224103}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2185,"braquial":1.438462,"tibial":1.224103}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2190,"braquial":1.436850,"tibial":1.221685}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2195,"braquial":1.436044,"tibial":1.220879}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2200,"braquial":1.435238,"tibial":1.220879}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2205,"braquial":1.435238,"tibial":1.220879}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2210,"braquial":1.436044,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2215,"braquial":1.436044,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2220,"braquial":1.436850,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2225,"braquial":1.438462,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2230,"braquial":1.440879,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2235,"braquial":1.440073,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2241,"braquial":1.441685,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2245,"braquial":1.441685,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2250,"braquial":1.440879,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2255,"braquial":1.440879,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2260,"braquial":1.440879,"tibial":1.218462}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2265,"braquial":1.439267,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2270,"braquial":1.436044,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2275,"braquial":1.435238,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2280,"braquial":1.435238,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2285,"braquial":1.434432,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2291,"braquial":1.434432,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2295,"braquial":1.435238,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2300,"braquial":1.435238,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2305,"braquial":1.435238,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2310,"braquial":1.436044,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2316,"braquial":1.436044,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2321,"braquial":1.436850,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2325,"braquial":1.436044,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2330,"braquial":1.434432,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2335,"braquial":1.435238,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2340,"braquial":1.434432,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2345,"braquial":1.435238,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2350,"braquial":1.434432,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2355,"braquial":1.434432,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2360,"braquial":1.434432,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2365,"braquial":1.434432,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2370,"braquial":1.436044,"tibial":1.220073}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2375,"braquial":1.436044,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2380,"braquial":1.436850,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2385,"braquial":1.436850,"tibial":1.219267}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2390,"braquial":1.436850,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2395,"braquial":1.436850,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2400,"braquial":1.436850,"tibial":1.218462}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2405,"braquial":1.436044,"tibial":1.217656}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2410,"braquial":1.432821,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2415,"braquial":1.433626,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2421,"braquial":1.430403,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2425,"braquial":1.429597,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2430,"braquial":1.428791,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2435,"braquial":1.427179,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2441,"braquial":1.426374,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2445,"braquial":1.423956,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2451,"braquial":1.422344,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2455,"braquial":1.420733,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2460,"braquial":1.419927,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2466,"braquial":1.419121,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2470,"braquial":1.419121,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2475,"braquial":1.418315,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2481,"braquial":1.418315,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2485,"braquial":1.419121,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2490,"braquial":1.421538,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2495,"braquial":1.419927,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2500,"braquial":1.420733,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2505,"braquial":1.421538,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2510,"braquial":1.423956,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2515,"braquial":1.420733,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2520,"braquial":1.423956,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2525,"braquial":1.423956,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2530,"braquial":1.424762,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2535,"braquial":1.424762,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2541,"braquial":1.426374,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2545,"braquial":1.427985,"tibial":1.216850}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2550,"braquial":1.430403,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2555,"braquial":1.432015,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2560,"braquial":1.432015,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2565,"braquial":1.433626,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2570,"braquial":1.433626,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2575,"braquial":1.434432,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2580,"braquial":1.433626,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2585,"braquial":1.424762,"tibial":1.211209}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2590,"braquial":1.421538,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2595,"braquial":1.422344,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2600,"braquial":1.422344,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2605,"braquial":1.421538,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2611,"braquial":1.420733,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2615,"braquial":1.420733,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2620,"braquial":1.420733,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2625,"braquial":1.421538,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2630,"braquial":1.422344,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2635,"braquial":1.423150,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2640,"braquial":1.421538,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2645,"braquial":1.419121,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2650,"braquial":1.419121,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2655,"braquial":1.416703,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2660,"braquial":1.415897,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2665,"braquial":1.413480,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2670,"braquial":1.412674,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2675,"braquial":1.411868,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2681,"braquial":1.411062,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2685,"braquial":1.419927,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2690,"braquial":1.420733,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2695,"braquial":1.419927,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2700,"braquial":1.419927,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2705,"braquial":1.419927,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2710,"braquial":1.418315,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2716,"braquial":1.419121,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2720,"braquial":1.420733,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2726,"braquial":1.419927,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2730,"braquial":1.419927,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2735,"braquial":1.419927,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2740,"braquial":1.420733,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2745,"braquial":1.415092,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2750,"braquial":1.415897,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2755,"braquial":1.417509,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2760,"braquial":1.419121,"tibial":1.211209}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2765,"braquial":1.419927,"tibial":1.212015}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2770,"braquial":1.420733,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2775,"braquial":1.422344,"tibial":1.215238}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2780,"braquial":1.423150,"tibial":1.216044}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2785,"braquial":1.421538,"tibial":1.214432}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2791,"braquial":1.420733,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2795,"braquial":1.420733,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2800,"braquial":1.421538,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2805,"braquial":1.421538,"tibial":1.213626}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2810,"braquial":1.423150,"tibial":1.212821}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2815,"braquial":1.423150,"tibial":1.212821}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2820,"braquial":1.420733,"tibial":1.212821}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2825,"braquial":1.415092,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2830,"braquial":1.415092,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2835,"braquial":1.415092,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2840,"braquial":1.415897,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2845,"braquial":1.423150,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2850,"braquial":1.422344,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2855,"braquial":1.422344,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2860,"braquial":1.422344,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2865,"braquial":1.421538,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2871,"braquial":1.422344,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2875,"braquial":1.419927,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2880,"braquial":1.418315,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2885,"braquial":1.419121,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2890,"braquial":1.421538,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2895,"braquial":1.419927,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2900,"braquial":1.420733,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2905,"braquial":1.419927,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2910,"braquial":1.419927,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2915,"braquial":1.417509,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2920,"braquial":1.419927,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2925,"braquial":1.424762,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2930,"braquial":1.424762,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2935,"braquial":1.424762,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2940,"braquial":1.423956,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2945,"braquial":1.423150,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2950,"braquial":1.424762,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2955,"braquial":1.427179,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2960,"braquial":1.427179,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2965,"braquial":1.427985,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2970,"braquial":1.427179,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2975,"braquial":1.429597,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2980,"braquial":1.431209,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2985,"braquial":1.431209,"tibial":1.210403}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2990,"braquial":1.426374,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":2995,"braquial":1.426374,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3001,"braquial":1.427179,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3005,"braquial":1.427179,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3010,"braquial":1.427179,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3015,"braquial":1.427985,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3020,"braquial":1.426374,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3025,"braquial":1.427179,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3030,"braquial":1.425568,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3035,"braquial":1.425568,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3040,"braquial":1.426374,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3045,"braquial":1.425568,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3051,"braquial":1.423956,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3056,"braquial":1.423956,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3060,"braquial":1.423150,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3065,"braquial":1.422344,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3070,"braquial":1.421538,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3075,"braquial":1.420733,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3081,"braquial":1.419121,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3086,"braquial":1.418315,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3090,"braquial":1.421538,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3095,"braquial":1.421538,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3100,"braquial":1.419927,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3105,"braquial":1.418315,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3110,"braquial":1.417509,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3115,"braquial":1.416703,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3120,"braquial":1.415897,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3125,"braquial":1.415897,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3131,"braquial":1.416703,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3135,"braquial":1.417509,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3140,"braquial":1.415897,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3145,"braquial":1.415092,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3151,"braquial":1.414286,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3155,"braquial":1.411062,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3160,"braquial":1.411868,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3165,"braquial":1.410256,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3170,"braquial":1.409451,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3175,"braquial":1.411062,"tibial":1.191062}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3180,"braquial":1.412674,"tibial":1.191868}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3185,"braquial":1.413480,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3190,"braquial":1.415897,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3195,"braquial":1.415092,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3200,"braquial":1.417509,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3205,"braquial":1.417509,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3210,"braquial":1.419121,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3215,"braquial":1.419927,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3220,"braquial":1.420733,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3225,"braquial":1.420733,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3231,"braquial":1.419927,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3235,"braquial":1.419121,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3240,"braquial":1.419121,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3245,"braquial":1.419121,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3250,"braquial":1.419121,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3255,"braquial":1.419121,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3261,"braquial":1.417509,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3265,"braquial":1.417509,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3270,"braquial":1.418315,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3275,"braquial":1.417509,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3280,"braquial":1.416703,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3285,"braquial":1.415897,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3291,"braquial":1.414286,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3295,"braquial":1.413480,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3300,"braquial":1.411062,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3305,"braquial":1.410256,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3310,"braquial":1.408645,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3315,"braquial":1.407839,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3320,"braquial":1.407033,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3325,"braquial":1.407033,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3330,"braquial":1.407033,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3335,"braquial":1.406227,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3340,"braquial":1.405421,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3345,"braquial":1.407839,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3350,"braquial":1.408645,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3355,"braquial":1.411062,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3360,"braquial":1.412674,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3365,"braquial":1.415092,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3371,"braquial":1.416703,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3375,"braquial":1.417509,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3380,"braquial":1.418315,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3385,"braquial":1.419121,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3390,"braquial":1.420733,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3395,"braquial":1.421538,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3401,"braquial":1.424762,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3405,"braquial":1.427179,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3410,"braquial":1.428791,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3415,"braquial":1.429597,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3420,"braquial":1.430403,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3425,"braquial":1.430403,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3430,"braquial":1.431209,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3435,"braquial":1.434432,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3440,"braquial":1.436044,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3446,"braquial":1.436044,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3450,"braquial":1.437656,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3456,"braquial":1.437656,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3460,"braquial":1.438462,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3465,"braquial":1.437656,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3470,"braquial":1.436044,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3475,"braquial":1.434432,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3480,"braquial":1.433626,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3486,"braquial":1.435238,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3490,"braquial":1.434432,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3495,"braquial":1.436850,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3500,"braquial":1.435238,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3505,"braquial":1.434432,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3510,"braquial":1.435238,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3515,"braquial":1.436850,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3520,"braquial":1.437656,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3525,"braquial":1.437656,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3530,"braquial":1.439267,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3535,"braquial":1.435238,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3541,"braquial":1.436850,"tibial":1.190256}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3545,"braquial":1.436850,"tibial":1.192674}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3550,"braquial":1.436044,"tibial":1.192674}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3555,"braquial":1.438462,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3560,"braquial":1.437656,"tibial":1.192674}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3565,"braquial":1.437656,"tibial":1.191868}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3570,"braquial":1.439267,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3575,"braquial":1.440073,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3580,"braquial":1.439267,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3585,"braquial":1.440073,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3591,"braquial":1.440879,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3595,"braquial":1.438462,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3600,"braquial":1.439267,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3605,"braquial":1.440879,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3610,"braquial":1.440073,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3615,"braquial":1.440073,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3620,"braquial":1.440073,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3625,"braquial":1.442491,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3630,"braquial":1.440073,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3635,"braquial":1.444103,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3640,"braquial":1.442491,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3645,"braquial":1.442491,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3650,"braquial":1.444103,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3655,"braquial":1.441685,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3660,"braquial":1.442491,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3665,"braquial":1.443297,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3670,"braquial":1.440879,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3675,"braquial":1.440879,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3680,"braquial":1.441685,"tibial":1.209597}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3685,"braquial":1.440879,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3690,"braquial":1.439267,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3695,"braquial":1.440073,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3701,"braquial":1.440073,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3705,"braquial":1.438462,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3710,"braquial":1.437656,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3715,"braquial":1.437656,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3720,"braquial":1.436850,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3725,"braquial":1.433626,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3731,"braquial":1.435238,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3735,"braquial":1.436850,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3740,"braquial":1.436044,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3745,"braquial":1.435238,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3750,"braquial":1.434432,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3755,"braquial":1.433626,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3760,"braquial":1.433626,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3765,"braquial":1.432821,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3771,"braquial":1.435238,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3775,"braquial":1.435238,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3781,"braquial":1.436850,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3785,"braquial":1.436044,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3791,"braquial":1.438462,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3795,"braquial":1.440073,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3801,"braquial":1.440073,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3805,"braquial":1.439267,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3811,"braquial":1.440879,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3815,"braquial":1.440879,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3820,"braquial":1.441685,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3825,"braquial":1.441685,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3831,"braquial":1.440073,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3835,"braquial":1.437656,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3840,"braquial":1.437656,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3846,"braquial":1.436850,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3850,"braquial":1.436850,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3855,"braquial":1.437656,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3860,"braquial":1.436850,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3865,"braquial":1.436850,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3870,"braquial":1.435238,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3875,"braquial":1.436044,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3881,"braquial":1.435238,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3885,"braquial":1.435238,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3890,"braquial":1.432821,"tibial":1.207985}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3896,"braquial":1.432015,"tibial":1.208791}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3900,"braquial":1.431209,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3905,"braquial":1.431209,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3910,"braquial":1.430403,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3915,"braquial":1.429597,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3920,"braquial":1.429597,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3925,"braquial":1.429597,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3930,"braquial":1.429597,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3935,"braquial":1.431209,"tibial":1.207179}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3940,"braquial":1.432015,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3945,"braquial":1.436044,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3950,"braquial":1.436044,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3956,"braquial":1.436850,"tibial":1.205568}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3960,"braquial":1.436850,"tibial":1.206374}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3965,"braquial":1.436850,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3970,"braquial":1.437656,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3975,"braquial":1.436850,"tibial":1.204762}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3980,"braquial":1.436850,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3985,"braquial":1.436044,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3991,"braquial":1.436850,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":3995,"braquial":1.435238,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4000,"braquial":1.435238,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4005,"braquial":1.434432,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4010,"braquial":1.433626,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4015,"braquial":1.434432,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4020,"braquial":1.433626,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4025,"braquial":1.435238,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4030,"braquial":1.435238,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4036,"braquial":1.436044,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4040,"braquial":1.436850,"tibial":1.203150}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4045,"braquial":1.431209,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4050,"braquial":1.430403,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4055,"braquial":1.428791,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4060,"braquial":1.427985,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4065,"braquial":1.427985,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4070,"braquial":1.426374,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4075,"braquial":1.427179,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4080,"braquial":1.426374,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4085,"braquial":1.425568,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4090,"braquial":1.424762,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4095,"braquial":1.427985,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4100,"braquial":1.428791,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4105,"braquial":1.427985,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4111,"braquial":1.428791,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4115,"braquial":1.427179,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4120,"braquial":1.427179,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4125,"braquial":1.425568,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4130,"braquial":1.423956,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4135,"braquial":1.422344,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4140,"braquial":1.420733,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4145,"braquial":1.422344,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4150,"braquial":1.421538,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4155,"braquial":1.422344,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4160,"braquial":1.422344,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4165,"braquial":1.423150,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4170,"braquial":1.423150,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4176,"braquial":1.423956,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4180,"braquial":1.423150,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4185,"braquial":1.423150,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4191,"braquial":1.423956,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4195,"braquial":1.421538,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4201,"braquial":1.420733,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4205,"braquial":1.421538,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4210,"braquial":1.421538,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4215,"braquial":1.423150,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4220,"braquial":1.423956,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4225,"braquial":1.423150,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4230,"braquial":1.424762,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4235,"braquial":1.423956,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4240,"braquial":1.424762,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4245,"braquial":1.424762,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4250,"braquial":1.424762,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4255,"braquial":1.420733,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4260,"braquial":1.419927,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4266,"braquial":1.419927,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4270,"braquial":1.420733,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4275,"braquial":1.419121,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4280,"braquial":1.418315,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4285,"braquial":1.418315,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4290,"braquial":1.419121,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4295,"braquial":1.419927,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4300,"braquial":1.419927,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4305,"braquial":1.420733,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4310,"braquial":1.421538,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4315,"braquial":1.419927,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4321,"braquial":1.419121,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4325,"braquial":1.418315,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4330,"braquial":1.418315,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4335,"braquial":1.419121,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4340,"braquial":1.418315,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4345,"braquial":1.416703,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4351,"braquial":1.417509,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4355,"braquial":1.421538,"tibial":1.192674}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4360,"braquial":1.421538,"tibial":1.192674}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4365,"braquial":1.420733,"tibial":1.192674}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4370,"braquial":1.421538,"tibial":1.192674}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4375,"braquial":1.423150,"tibial":1.191868}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4381,"braquial":1.423150,"tibial":1.190256}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4385,"braquial":1.423150,"tibial":1.191868}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4390,"braquial":1.422344,"tibial":1.191868}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4396,"braquial":1.423956,"tibial":1.191062}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4400,"braquial":1.423150,"tibial":1.191062}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4405,"braquial":1.421538,"tibial":1.191062}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4410,"braquial":1.420733,"tibial":1.190256}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4415,"braquial":1.421538,"tibial":1.191062}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4420,"braquial":1.419927,"tibial":1.191868}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4425,"braquial":1.419121,"tibial":1.191868}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4430,"braquial":1.419121,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4435,"braquial":1.420733,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4440,"braquial":1.420733,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4445,"braquial":1.420733,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4451,"braquial":1.420733,"tibial":1.193480}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4455,"braquial":1.419927,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4460,"braquial":1.419927,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4466,"braquial":1.420733,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4471,"braquial":1.419927,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4475,"braquial":1.419121,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4480,"braquial":1.419121,"tibial":1.202344}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4485,"braquial":1.419927,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4490,"braquial":1.419121,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4495,"braquial":1.417509,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4500,"braquial":1.417509,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4505,"braquial":1.417509,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4510,"braquial":1.417509,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4515,"braquial":1.418315,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4521,"braquial":1.419927,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4525,"braquial":1.420733,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4530,"braquial":1.419927,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4535,"braquial":1.418315,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4540,"braquial":1.418315,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4545,"braquial":1.418315,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4550,"braquial":1.418315,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4555,"braquial":1.420733,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4560,"braquial":1.419927,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4565,"braquial":1.419121,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4570,"braquial":1.420733,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4575,"braquial":1.421538,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4580,"braquial":1.421538,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4585,"braquial":1.421538,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4591,"braquial":1.422344,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4595,"braquial":1.422344,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4601,"braquial":1.422344,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4605,"braquial":1.422344,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4610,"braquial":1.421538,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4615,"braquial":1.420733,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4620,"braquial":1.420733,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4625,"braquial":1.419121,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4631,"braquial":1.419927,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4635,"braquial":1.420733,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4641,"braquial":1.419927,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4645,"braquial":1.419927,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4651,"braquial":1.419927,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4655,"braquial":1.419121,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4660,"braquial":1.418315,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4665,"braquial":1.419121,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4671,"braquial":1.417509,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4676,"braquial":1.415897,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4680,"braquial":1.416703,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4685,"braquial":1.418315,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4690,"braquial":1.417509,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4695,"braquial":1.417509,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4700,"braquial":1.419121,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4705,"braquial":1.419121,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4710,"braquial":1.419121,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4715,"braquial":1.419121,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4720,"braquial":1.419927,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4725,"braquial":1.420733,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4731,"braquial":1.421538,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4735,"braquial":1.420733,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4740,"braquial":1.419927,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4745,"braquial":1.419927,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4750,"braquial":1.419121,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4755,"braquial":1.418315,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4760,"braquial":1.418315,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4765,"braquial":1.417509,"tibial":1.203956}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4770,"braquial":1.417509,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4775,"braquial":1.418315,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4780,"braquial":1.417509,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4785,"braquial":1.415897,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4790,"braquial":1.415897,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4795,"braquial":1.415092,"tibial":1.200733}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4800,"braquial":1.413480,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4805,"braquial":1.412674,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4810,"braquial":1.411868,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4815,"braquial":1.411868,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4820,"braquial":1.411868,"tibial":1.199927}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4825,"braquial":1.409451,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4830,"braquial":1.411868,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4835,"braquial":1.409451,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4840,"braquial":1.410256,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4845,"braquial":1.410256,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4850,"braquial":1.411868,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4855,"braquial":1.412674,"tibial":1.194286}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4861,"braquial":1.417509,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4865,"braquial":1.416703,"tibial":1.195092}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4871,"braquial":1.416703,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4876,"braquial":1.416703,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4880,"braquial":1.416703,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4885,"braquial":1.416703,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4890,"braquial":1.416703,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4895,"braquial":1.415897,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4900,"braquial":1.415897,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4905,"braquial":1.417509,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4910,"braquial":1.418315,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4915,"braquial":1.418315,"tibial":1.196703}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4921,"braquial":1.417509,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4925,"braquial":1.418315,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4931,"braquial":1.416703,"tibial":1.199121}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4935,"braquial":1.418315,"tibial":1.201538}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4940,"braquial":1.418315,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4945,"braquial":1.419121,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4951,"braquial":1.418315,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4955,"braquial":1.416703,"tibial":1.198315}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4960,"braquial":1.411062,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4965,"braquial":1.412674,"tibial":1.197509}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4970,"braquial":1.411062,"tibial":1.195897}
+{"Nombre":N N,"Edad":17,"Altura":171,"Modo":vopcf}
+Datos recibidos de Arduino: {"t":4975,"braquial":1.411868,"tibial":1.195897}
